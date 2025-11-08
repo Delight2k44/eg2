@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SteadyScore | Financial Resilience Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="steadyscore.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">S</span>
+      <div class="brand-copy">
+        <strong>SteadyScore</strong>
+        <small>Financial Resilience for Everyone</small>
+      </div>
+    </div>
+    <nav class="site-nav">
+      <a href="#who">Who It’s For</a>
+      <a href="#how">How It Works</a>
+      <a href="#score-lab">Score Lab</a>
+      <a href="#safety">Safety Shield</a>
+      <a href="#tech">Technology</a>
+      <a href="#impact">Impact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Know Your Real <span class="highlight">Financial Strength</span></h1>
+        <p>
+          SteadyScore helps everyday South Africans capture invisible income, build resilient money habits, and stay safe from digital scams.
+          Designed for low bandwidth, low literacy, and high hustle.
+        </p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#score-lab">Try the Score Lab</a>
+          <a class="btn ghost" href="#how">See How It Works</a>
+        </div>
+        <ul class="trust-points">
+          <li>AI that recognises cash, grants, and side hustles</li>
+          <li>POPIA-first data control and consent</li>
+          <li>Built with African Bank to unlock fair finance</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <div class="phone-frame">
+          <div class="phone-header">
+            <span class="pill income">Income Stability 72</span>
+            <span class="pill buffer">Emergency Buffer 38</span>
+          </div>
+          <div class="phone-score">
+            <div class="score-ring">
+              <div class="score-value">64</div>
+              <span>Resilience</span>
+            </div>
+            <p class="score-tip">Add a stokvel deposit each month to lift your score by 12 points.</p>
+          </div>
+          <div class="phone-feed">
+            <article>
+              <h4>Scam Alert Neutralised</h4>
+              <p>“Send R50 admin fee” flagged as fraud. Legit lenders never charge upfront.</p>
+            </article>
+            <article>
+              <h4>Coach Tip</h4>
+              <p>Save R10/day for 60 days to build a two-week buffer.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="personas" id="who">
+      <header class="section-header">
+        <h2>Who SteadyScore Champions</h2>
+        <p>Respecting the effort it takes to stretch every rand while juggling hustle, family, and community.</p>
+      </header>
+      <div class="persona-grid">
+        <button class="persona-card active" data-persona="spaza">
+          <h3>Spaza & Side Hustle Owners</h3>
+          <p>Capture your daily cash sales and see your resilience climb.</p>
+        </button>
+        <button class="persona-card" data-persona="grants">
+          <h3>SASSA Grant Managers</h3>
+          <p>Log grant SMS slips, track spend, and protect household budgets.</p>
+        </button>
+        <button class="persona-card" data-persona="gig">
+          <h3>Gig & Ride-Share Drivers</h3>
+          <p>Blend rides, tips, and e-hailing payouts into one stability view.</p>
+        </button>
+        <button class="persona-card" data-persona="overdebt">
+          <h3>Over-Indebted Recoverers</h3>
+          <p>Right-size repayments with an AI coach that keeps you accountable.</p>
+        </button>
+      </div>
+      <div class="persona-detail">
+        <h3 class="persona-title">Spaza & Side Hustle Owners</h3>
+        <p class="persona-copy">
+          Sipho runs a tuckshop in Alexandra. By snapping weekly cashbook pages and SMS airtime receipts, SteadyScore proves his income diversity,
+          simulates a rainy-day fund, and gives lenders a verified profile—without a single payslip.
+        </p>
+        <ul class="persona-insights">
+          <li><strong>Invisible Income Mapper</strong> auto-tags cash entries, airtime swaps, and stokvel payouts.</li>
+          <li><strong>Resilience Alerts</strong> nudge when income dips or stock purchases spike.</li>
+          <li><strong>Digital Safety Shield</strong> keeps fake supplier invoices out of the till.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="how-it-works" id="how">
+      <header class="section-header">
+        <h2>The 4-Step Flow Built for Low Bandwidth</h2>
+        <p>Straightforward, guided, and ready for feature phones with patchy signal.</p>
+      </header>
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-number">1</span>
+          <h3>Tell Us How You Earn</h3>
+          <p>Select grants, hustle cash, remittances, or formal salary so the AI knows what to recognise.</p>
+          <ul>
+            <li>Tap to add multiple income streams</li>
+            <li>Voice notes and photos accepted</li>
+            <li>IsiZulu, isiXhosa, Sesotho (coming soon)</li>
+          </ul>
+        </article>
+        <article class="step-card">
+          <span class="step-number">2</span>
+          <h3>Add Your Money</h3>
+          <p>Upload SMS screenshots, snap receipts, or type cash entries. Open banking is optional, consent-first.</p>
+          <ul>
+            <li>Offline capture syncs later</li>
+            <li>Automatic amount + merchant detection</li>
+            <li>Tokenised storage on device</li>
+          </ul>
+        </article>
+        <article class="step-card">
+          <span class="step-number">3</span>
+          <h3>Get Your Resilience Score</h3>
+          <p>An explainable 0–100 score across stability, debt exposure, emergency buffer, and smart spending.</p>
+          <ul>
+            <li>Colour-coded dashboard</li>
+            <li>Personalised nudges in plain language</li>
+            <li>Shareable PDF when you choose</li>
+          </ul>
+        </article>
+        <article class="step-card">
+          <span class="step-number">4</span>
+          <h3>Stay Scam-Proof</h3>
+          <p>Paste suspicious messages. Get instant risk verdicts, with reasons and local language safety tips.</p>
+          <ul>
+            <li>Works with SMS, WhatsApp, voice notes</li>
+            <li>Confidence score + next steps</li>
+            <li>Community scam trend map</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="score-lab" id="score-lab">
+      <div class="score-lab-text">
+        <header class="section-header">
+          <h2>Score Lab: Simulate Resilience</h2>
+          <p>Adjust the levers to see how diversified income, lower debt exposure, and savings change your resilience.</p>
+        </header>
+        <form class="score-controls" aria-describedby="score-summary">
+          <label>
+            Income Stability
+            <input type="range" min="0" max="100" value="60" data-weight="0.35" name="income">
+            <span class="value">60</span>
+          </label>
+          <label>
+            Debt Exposure
+            <input type="range" min="0" max="100" value="45" data-weight="0.2" name="debt">
+            <span class="value">45</span>
+          </label>
+          <label>
+            Emergency Buffer
+            <input type="range" min="0" max="100" value="30" data-weight="0.25" name="buffer">
+            <span class="value">30</span>
+          </label>
+          <label>
+            Spending Behaviour
+            <input type="range" min="0" max="100" value="55" data-weight="0.2" name="spend">
+            <span class="value">55</span>
+          </label>
+        </form>
+      </div>
+      <div class="score-lab-display" id="score-summary">
+        <div class="score-meter">
+          <svg viewBox="0 0 36 36" class="circular-chart">
+            <path class="circle-bg" d="M18 2.0845a15.9155 15.9155 0 0 1 0 31.831"></path>
+            <path class="circle" d="M18 2.0845a15.9155 15.9155 0 0 1 0 31.831"></path>
+          </svg>
+          <div class="score-meter-value">
+            <span class="score-value">58</span>
+            <small>Financial Resilience</small>
+          </div>
+        </div>
+        <div class="score-insights">
+          <h3>AI Coach Suggests</h3>
+          <p class="primary-tip">Add a second income stream worth R400/month to push stability above 70.</p>
+          <p class="secondary-tip">Bring debt exposure under 35% to unlock better loan offers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="safety-shield" id="safety">
+      <div class="safety-copy">
+        <header class="section-header">
+          <h2>Digital Safety Shield</h2>
+          <p>Paste the message that feels “off”. SteadyScore’s scam detector responds instantly with clarity.</p>
+        </header>
+        <ul class="safety-points">
+          <li><strong>NLP engine</strong> trained on thousands of South African scam patterns.</li>
+          <li><strong>Confidence score</strong> helps you decide in seconds.</li>
+          <li><strong>Plain-language advice</strong> tells you exactly what to do next.</li>
+        </ul>
+      </div>
+      <div class="safety-tool">
+        <label for="scam-input">Paste suspicious SMS or WhatsApp text</label>
+        <textarea id="scam-input" rows="4" placeholder="e.g. Your loan has been approved! Send R50 to 071 123 4567 to release the funds."></textarea>
+        <button class="btn primary" id="scan-btn" type="button">Scan Message</button>
+        <div class="scan-result neutral">
+          <div class="result-header">
+            <span class="risk-level">Awaiting scan…</span>
+            <span class="confidence">Confidence —</span>
+          </div>
+          <p class="result-body">We’ll tell you why a message is risky, suspicious, or safe.</p>
+          <ul class="result-tips"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <header class="section-header">
+        <h2>Built-In Superpowers</h2>
+        <p>Every module is optimised for low data consumption, offline sync, and multilingual support.</p>
+      </header>
+      <div class="feature-grid">
+        <article>
+          <h3>Invisible Income Mapper</h3>
+          <p>OCR + speech-to-text pull amounts from SMS, receipts, and voice notes—even when recorded in isiZulu slang.</p>
+        </article>
+        <article>
+          <h3>Resilience Dashboard</h3>
+          <p>Colour bars and iconography keep insights clear for low literacy users, while lenders get granular analytics.</p>
+        </article>
+        <article>
+          <h3>AI Financial Coach</h3>
+          <p>Groq-hosted Llama 3 dishes snackable, culturally-aware tips aligned with stokvel culture and family support.</p>
+        </article>
+        <article>
+          <h3>Offline-First Playbook</h3>
+          <p>Critical flows run without signal; smart caching syncs when data is available.</p>
+        </article>
+        <article>
+          <h3>Community Insights</h3>
+          <p>Anonymised, opt-in data surfaces scam trends by province and income type for public safety partners.</p>
+        </article>
+        <article>
+          <h3>Consent & Control</h3>
+          <p>Every data touchpoint carries POPIA-aligned prompts, transparent logs, and portable exports.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="tech-stack" id="tech">
+      <header class="section-header">
+        <h2>Technology Spine</h2>
+        <p>Secure, explainable, and affordable to deploy across the continent.</p>
+      </header>
+      <div class="stack-grid">
+        <article>
+          <h3>Frontend</h3>
+          <ul>
+            <li>Flutter 3, Material You for Android-first UI</li>
+            <li>Offline capable forms & media capture</li>
+            <li>Lightweight animations < 1MB</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Backend & Data</h3>
+          <ul>
+            <li>Firebase Auth (phone + WhatsApp OTP)</li>
+            <li>Firestore with encrypted sensitive fields</li>
+            <li>Cloud Functions for scoring pipelines</li>
+          </ul>
+        </article>
+        <article>
+          <h3>AI Models</h3>
+          <ul>
+            <li>spaCy + Hugging Face for SA financial linguistics</li>
+            <li>LightGBM scoring engine with bias audits</li>
+            <li>Groq-hosted Llama 3 coach with guardrails</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Security</h3>
+          <ul>
+            <li>AES-256 at rest, TLS 1.3 in transit</li>
+            <li>Tokenised data storage, rotating keys</li>
+            <li>In-app consent ledger & data deletion</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="ethics">
+      <header class="section-header">
+        <h2>Ethics & Fairness</h2>
+        <p>Financial dignity means the model must be transparent, auditable, and inclusive.</p>
+      </header>
+      <div class="ethics-grid">
+        <article>
+          <h3>Bias Monitoring</h3>
+          <p>Quarterly fairness checks across gender, location, and informal income types ensure balanced outcomes.</p>
+        </article>
+        <article>
+          <h3>Explainability</h3>
+          <p>Users see why their score moved up or down, with plain-language pillar breakdowns.</p>
+        </article>
+        <article>
+          <h3>Data Sovereignty</h3>
+          <p>Raw receipts and voice notes stay in the user’s encrypted vault; analytics run on anonymised aggregates.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="business-model">
+      <header class="section-header">
+        <h2>Sustainable Impact Model</h2>
+        <p>Mission-first, but built to scale with ethical partners.</p>
+      </header>
+      <div class="business-pillars">
+        <article>
+          <h3>Free Core App</h3>
+          <p>Resilience score, scam shield, and basic coaching are free forever for households.</p>
+        </article>
+        <article>
+          <h3>B2B Insights</h3>
+          <p>Licensed dashboards help banks like African Bank reach underbanked customers responsibly.</p>
+        </article>
+        <article>
+          <h3>Embedded Finance</h3>
+          <p>Optional, vetted offers for micro-insurance, savings circles, and fair credit.</p>
+        </article>
+        <article>
+          <h3>Premium Toolkit</h3>
+          <p>R10–R20/month unlocks automated stokvel planners and multi-household budgeting.</p>
+        </article>
+        <article>
+          <h3>Impact Grants</h3>
+          <p>Partnerships with government and NGOs fund scam education and youth employment.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="impact" id="impact">
+      <header class="section-header">
+        <h2>Impact Dashboard</h2>
+        <p>A glimpse at the steady strides toward financial justice.</p>
+      </header>
+      <div class="impact-stats">
+        <article>
+          <strong>68%</strong>
+          <span>Users increase emergency buffers within 3 months.</span>
+        </article>
+        <article>
+          <strong>92%</strong>
+          <span>Scam messages caught before money leaves accounts.</span>
+        </article>
+        <article>
+          <strong>34k</strong>
+          <span>Informal earners surfaced to lenders with consent.</span>
+        </article>
+        <article>
+          <strong>4.8★</strong>
+          <span>User rating for clarity and cultural relevance.</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="cta-card">
+        <h2>Let’s Build Financial Resilience Together</h2>
+        <p>Join the pilot with African Bank, bring SteadyScore to your community, or help us expand language support.</p>
+        <div class="cta-actions">
+          <a class="btn primary" href="mailto:hello@steadyscore.africa">Book a Demo</a>
+          <a class="btn ghost" href="#tech">View Technical Playbook</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <span class="brand-mark">S</span>
+      <strong>SteadyScore</strong>
+    </div>
+    <p>Data belongs to the user. Always.</p>
+    <nav>
+      <a href="#who">Who It’s For</a>
+      <a href="#score-lab">Score Lab</a>
+      <a href="#safety">Safety Shield</a>
+      <a href="mailto:hello@steadyscore.africa">Contact</a>
+    </nav>
+    <small>© 2025 SteadyScore. Built in South Africa for South Africa.</small>
+  </footer>
+
+  <script src="steadyscore.js" defer></script>
+</body>
+</html>
